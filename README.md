@@ -89,6 +89,11 @@ Important: if you deploy only Flutter and not FastAPI, uploads will still fail.
 In a deployed browser app, `localhost` points to the user's own computer, not to
 your development machine.
 
+The included `render.yaml` uses Render's free plan and avoids persistent disk
+configuration so it should not require payment just for the demo backend. Free
+services can sleep or restart; use a paid always-on service with persistent
+storage for production.
+
 See `DEPLOYMENT.md` for the ready-to-use Render/Docker deployment files added
 to this project.
 

@@ -20,11 +20,18 @@ the visitor's own machine.
 FINSIGHT_ALLOWED_ORIGINS=https://your-flutter-site-url
 ```
 
-The backend uses a persistent disk at `/var/data/finsight` through:
+The default `render.yaml` uses Render's free web service plan and does not
+attach a persistent disk, so uploaded files may be lost if the service restarts.
+That is fine for demos and assessments, but not for production.
+
+For production, add a persistent disk and set:
 
 ```text
 FINSIGHT_STORAGE_ROOT=/var/data/finsight
 ```
+
+Render may ask for payment details when a persistent disk or paid always-on plan
+is enabled.
 
 After deploy, test:
 
