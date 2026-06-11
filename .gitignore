@@ -1,0 +1,18 @@
+# Flutter
+.dart_tool/
+.flutter-plugins*
+.packages
+build/
+.idea/
+*.iml
+
+# Python
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/venv/
+
+# Runtime uploads and outputs
+backend/app/storage/uploads/*
+!backend/app/storage/uploads/.gitkeep
+backend/app/storage/outputs/*
+!backend/app/storage/outputs/.gitkeep

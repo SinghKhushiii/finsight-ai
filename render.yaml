@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: finsight-ai-backend
+    env: python
+    rootDir: backend
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: FINSIGHT_ALLOWED_ORIGINS
+        sync: false
+      - key: FINSIGHT_STORAGE_ROOT
+        value: /var/data/finsight
+    disk:
+      name: finsight-data
+      mountPath: /var/data
+      sizeGB: 1

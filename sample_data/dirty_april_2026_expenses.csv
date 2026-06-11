@@ -1,0 +1,11 @@
+txn_id,submission_date,txn_date,amount_raw,currency_raw,vendor_raw,description,department,cost_center,submitted_by,receipt_attached,notes
+TXN-1001,2026-04-03 11:20:00,03/04/2026,"₹1,50,000",INR,AWS,EC2 April hosting,engg,CC001,Asha Nair,yes,
+TXN-1002,04-04-2026,20260403,"USD 1250",USD,amazon-web-services,RDS April database,enginering,CC001,Asha Nair,yes,
+TXN-1003,1712188800,1712102400000,"S$ 180",SGD,zoom.us,Zoom subscription,product,CC003,Dev Shah,no,renewal
+TXN-1004,05.04.2026,05.04.2026,TBD,INR,Uber Technologies,Airport cab,sales,CC002,Rhea Mehta,yes,
+TXN-1005,2026/04/06,06 Apr 2026,"₹2,450",INR,,team lunch with swiggy,ops,CC004,Imran Khan,yes,
+TXN-1006,2026-04-07,2026-04-07,"₹8,999",INR,FLIPKART INTERNET PVT LTD,personal clothing order,finance,CC005,Nakul Rao,no,home delivery
+TXN-1007,2026-04-08,2026-04-08,"EUR 320",EUR,Adobe Systems,Adobe license renewal,design,CC003,Priya Das,yes,
+TXN-1008,2026-04-08,2026-04-08,"EUR 320",EUR,adobe.com,Adobe license renewal,design,CC003,Priya Das,yes,duplicate submission
+TXN-1009,2026-04-08,2026-04-08,"EUR 320",EUR,adobe.com,Adobe license renewal,design,CC003,Priya Das,yes,duplicate submission
+TXN-1010,2026-04-09,2026-04-09,"₹-1,200",INR,UBER INDIA,Refund for ride,business development,CC002,Rhea Mehta,yes,refund

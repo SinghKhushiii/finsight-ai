@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.pytest_cache/
+app/storage/uploads/*
+app/storage/outputs/*
+!app/storage/uploads/.gitkeep
+!app/storage/outputs/.gitkeep

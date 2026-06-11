@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+openpyxl
+python-multipart
+pydantic
+pdfplumber
+rapidfuzz
